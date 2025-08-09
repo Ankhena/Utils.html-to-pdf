@@ -1,0 +1,13 @@
+body {
+  padding: 0;
+  background: #ffffff;
+}
+
+.no-print {
+  display: none;
+}
+
+.break {
+  break-before: page; /* Современный стандарт */
+  /* page-break-before: always; */ /* Для совместимости */
+}
